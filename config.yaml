@@ -1,0 +1,28 @@
+index_name: rag_chunks_v1
+
+chunk:
+  method: heading_aware
+  fallback_tokens: 300
+  overlap_tokens: 75
+
+retrieval:
+  mode: hybrid          # or: elser
+  per_channel_k: 20
+  final_top_k: 5
+  rrf_k: 60
+  use_reranker: false
+
+llm:
+  provider: ollama
+  model: phi3:mini      # tiny + fast on MacBook Air
+  max_new_tokens: 200
+  temperature: 0.2
+
+elastic:
+  url: http://localhost:9200
+  username: elastic
+  password: ""   
+  dims: 384                    # matches bge-small-en
+
+google_drive:
+  folder_id: ""                

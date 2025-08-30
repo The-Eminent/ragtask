@@ -1,0 +1,41 @@
+# OS junk
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+.env
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Logs & cache
+*.log
+*.tmp
+
+# App data
+# Keep the directory but ignore actual PDFs, embeddings, caches, etc.
+data/
+!data/.gitkeep
+data/**/*.pdf
+data/**/*.PDF
+data/**/*.jsonl
+data/**/*.parquet
+data/**/*.csv
+data/**/cache/
+data/**/.cache/
+
+# Streamlit
+.streamlit/
+
+# Node (if any UI deps later)
+node_modules/
+
+# Mac quarantine tags
+*.icloud
